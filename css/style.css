@@ -31,7 +31,9 @@ button{font:inherit}
    margin:26px auto 18px;
    font:700 38px 'Space Grotesk';
    background-image: url(avatar.jpeg);
-   background-size: contain;
+     background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
    border:5px solid var(--surface);
    box-shadow:0 0 0 1px var(--accent)
    
