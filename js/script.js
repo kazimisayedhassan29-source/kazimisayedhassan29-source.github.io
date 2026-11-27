@@ -54,7 +54,6 @@ const portfolioData = {
 document.getElementById("aboutText").textContent = portfolioData.personal.about;
 document.getElementById("infoName").textContent = portfolioData.personal.fullName;
 document.getElementById("infoLocation").textContent = portfolioData.personal.location;
-document.getElementById("profileInitials").textContent = "HK";
 document.getElementById("emailLink").href = `mailto:${portfolioData.personal.email}`;
 document.getElementById("emailLink").innerHTML = `${portfolioData.personal.email} <span>↗</span>`;
 document.getElementById("year").textContent = new Date().getFullYear();
